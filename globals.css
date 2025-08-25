@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-orange: #FF6900;
+  --brand-navy: #002953;
+  --brand-gray: #A6A6A6;
+}
+
+html, body {
+  background: #ffffff;
+}
